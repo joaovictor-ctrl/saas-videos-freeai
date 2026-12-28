@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48" fill="none">
+  <title>NAPSE cursor — padrão</title>
+  <!-- Hotspot (ponta): (4, 4) no viewBox. Contorno branco 2 px + sombra suave para contraste em fundo claro e escuro. -->
+  <desc>Seta padrão NAPSE com preenchimento roxo, contorno branco e sombra suave.</desc>
+  <defs>
+    <!-- Preenchimento: Napse Purple #6B3FF0 (manual Napse_Identidade_Visual v1/v2, "CTAs, destaques") com leve luz superior. -->
+    <linearGradient id="napse-def-fill" x1="0.1" y1="0" x2="0.9" y2="1">
+      <stop offset="0" stop-color="#7C52F4"/>
+      <stop offset="1" stop-color="#6B3FF0"/>
+    </linearGradient>
+    <filter id="napse-def-shadow" x="-40%" y="-40%" width="180%" height="190%" color-interpolation-filters="sRGB">
+      <feDropShadow dx="0" dy="1.1" stdDeviation="1.2" flood-color="#111827" flood-opacity="0.30"/>
+    </filter>
+  </defs>
+  <g filter="url(#napse-def-shadow)">
+    <path d="M5.05 5.02A0.6 0.6 0 0 0 4.04 5.47L4.04 29.93A2 2 0 0 0 7.4 31.41L10.02 28.99A1.6 1.6 0 0 1 12.56 29.49L15.55 35.99A1.9 1.9 0 0 0 18.06 36.93L19.49 36.28A1.9 1.9 0 0 0 20.44 33.75L17.62 27.62A1.5 1.5 0 0 1 18.98 25.5L22.64 25.5A1.8 1.8 0 0 0 23.86 22.37Z" fill="url(#napse-def-fill)" stroke="#FFFFFF" stroke-width="2" stroke-linejoin="round"/>
+  </g>
+</svg>

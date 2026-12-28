@@ -1,0 +1,32 @@
+{
+  "name": "saas-videos-freeai",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Starter pessoal de vídeos de SaaS com Remotion + preview web para trabalhar no FreeAI",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "typecheck": "tsc --noEmit",
+    "studio": "remotion studio src/remotion/index.ts",
+    "render:vertical": "remotion render src/remotion/index.ts SaasReelVertical out/saas-reel-vertical.mp4",
+    "render:horizontal": "remotion render src/remotion/index.ts SaasDemoHorizontal out/saas-demo-horizontal.mp4",
+    "still:vertical": "remotion still src/remotion/index.ts SaasReelVertical out/saas-reel-vertical.png --frame=200",
+    "still:horizontal": "remotion still src/remotion/index.ts SaasDemoHorizontal out/saas-demo-horizontal.png --frame=200"
+  },
+  "dependencies": {
+    "@remotion/player": "4.0.551",
+    "react": "18.3.1",
+    "react-dom": "18.3.1",
+    "remotion": "4.0.551"
+  },
+  "devDependencies": {
+    "@remotion/cli": "4.0.551",
+    "@types/react": "18.3.18",
+    "@types/react-dom": "18.3.5",
+    "@vitejs/plugin-react": "4.3.4",
+    "typescript": "5.7.3",
+    "vite": "^6.4.6"
+  }
+}

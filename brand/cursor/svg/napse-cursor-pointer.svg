@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48" fill="none">
+  <title>NAPSE cursor — pointer / hover</title>
+  <!-- Hotspot (ponta do dedo indicador): (13.5, 4) no viewBox 0 0 48 48. -->
+  <desc>Mão de clique NAPSE para hover sobre botões e links. Mesmo preenchimento roxo #6B3FF0 e contorno branco da seta padrão.</desc>
+  <defs>
+    <!-- Preenchimento: Napse Purple #6B3FF0 (manual Napse_Identidade_Visual v1/v2, "CTAs, destaques") com leve luz superior. -->
+    <linearGradient id="napse-ptr-fill" gradientUnits="userSpaceOnUse" x1="8" y1="4" x2="30" y2="40">
+      <stop offset="0" stop-color="#7C52F4"/>
+      <stop offset="1" stop-color="#6B3FF0"/>
+    </linearGradient>
+    <filter id="napse-ptr-shadow" x="-40%" y="-40%" width="180%" height="190%" color-interpolation-filters="sRGB">
+      <feDropShadow dx="0" dy="1.1" stdDeviation="1.2" flood-color="#111827" flood-opacity="0.30"/>
+    </filter>
+  </defs>
+  <g transform="translate(0 -0.19)">
+    <g filter="url(#napse-ptr-shadow)">
+      <g fill="#FFFFFF" stroke="#FFFFFF" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M13.6 7.4V25" stroke-width="6.40"/>
+      <g stroke-width="6.20"><path d="M18.9 19.2V26"/><path d="M23.9 20.4V26.5"/><path d="M28.6 22.2V27.5"/><path d="M12.2 27.2L7.6 22.6"/></g>
+      <path d="M11.4 24.5H30.8V31.2C30.8 35.4 28.2 38.6 24.4 38.6H18.2C14.6 38.6 12.2 36.4 11.4 33.2Z" stroke="#FFFFFF" stroke-width="2"/>
+    </g>
+    </g>
+    <!-- Recolore as capsulas com o gradiente da marca -->
+    <g fill="url(#napse-ptr-fill)" stroke="url(#napse-ptr-fill)" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M13.6 7.4V25" stroke-width="4.40"/>
+      <g stroke-width="4.20"><path d="M18.9 19.2V26"/><path d="M23.9 20.4V26.5"/><path d="M28.6 22.2V27.5"/><path d="M12.2 27.2L7.6 22.6"/></g>
+      <path d="M11.4 24.5H30.8V31.2C30.8 35.4 28.2 38.6 24.4 38.6H18.2C14.6 38.6 12.2 36.4 11.4 33.2Z" stroke="none" stroke-width="0"/>
+    </g>
+    <!-- Sulcos sutis entre os dedos -->
+    <g stroke="#4E2BC4" stroke-opacity="0.55" stroke-width="0.7" stroke-linecap="round"><path d="M16.75 20.2V27.6"/><path d="M21.75 21.2V28"/><path d="M26.55 22.6V28.4"/></g>
+  </g>
+</svg>
