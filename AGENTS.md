@@ -151,3 +151,13 @@ npm run render:horizontal   # out/saas-demo-horizontal.mp4 (1920×1080)
 Para conferir um quadro sem renderizar o vídeo inteiro: `npm run still:vertical` ou `npm run still:horizontal`.
 
 Não faça commit de `node_modules`, `dist`, `out` nem arquivos `.mp4`.
+
+
+## Skills de criação de vídeo
+
+Antes de criar ou adaptar um vídeo, leia `skills/README.md`.
+
+- `skills/video-reference/`: desmontar uma referência e remontar com a NAPSE (leia também `skills/video-reference/references/napse-workflow.md`).
+- `skills/motion-os/`: vídeos em código (Remotion), `reel.json` e revisão cena a cena com o player local.
+
+Só programe a animação depois que o storyboard for aprovado.
